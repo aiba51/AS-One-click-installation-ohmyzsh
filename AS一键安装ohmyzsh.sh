@@ -39,8 +39,8 @@ else
 fi
 # 设置
 zshrc="/root/.zshrc"
-old_1='ZSH_THEME="robbyrussell"'
-new_1='ZSH_THEME="wezm+"'
+#old_1='ZSH_THEME="robbyrussell"'
+#new_1='ZSH_THEME="wezm+"'
 old_2="plugins=(git)"
 new_2="plugins=(git zsh-autosuggestions zsh-syntax-highlighting z)"
 # 设置ssh服务启动别名"sshd"
@@ -50,7 +50,9 @@ if [ "$status_a" -eq 0 ] && [ "$status_b" -eq 0 ]; then
 		echo "zshrc 文件已经是最新设置！"
 	else
 		echo "正在设置 zshrc 文件..."
-		sed -i -e "s|$old_1|$new_1|" -e "s|$old_2|$new_2|" -e "\$a$ssh_alias" "$zshrc"
+		#sed -i -e "s|$old_1|$new_1|" "$zshrc"
+		sed -i -e "s|$old_2|$new_2|" "$zshrc"
+		sed -i -e "\$a$ssh_alias" "$zshrc"
 	fi
 else
 	echo "插件克隆失败，请重试！"
