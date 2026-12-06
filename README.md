@@ -9,7 +9,7 @@ chmod +x AS一键安装ohmyzsh.sh
 ```
 
 #### 特别注意
-需要在 `~/.bashrc`  或  `~/.bash_profile`  末尾加一句：
+需要在`~/.bashrc`或`~/.bash_profile`末尾加一句：
 ```
 # 如果不在 zsh 里，就启动 zsh
 if [ -z "$ZSH_VERSION" ] && [ -t 1 ]; then
@@ -22,6 +22,6 @@ fi
 可以修改短主机名，但是主题会无法使用，原因未知！
 如需修改以下作为代替，请在`~/.zshrc`末尾添加以下:
 ```
-# 简单好看的提示符，带颜色,`sbx`为要显示的主机名
+# 简单好看的提示符，带颜色, "sbx" 为要显示的主机名
 PROMPT='%F{green}%n@sbx%f:%F{blue}%~%f%# '
 ```
