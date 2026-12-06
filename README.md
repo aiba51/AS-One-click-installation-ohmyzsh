@@ -9,7 +9,7 @@ chmod +x AS一键安装ohmyzsh.sh
 ```
 
 #### 特别注意
-需要在"~/.bashrc"或"~/.bash_profile"末尾加一句：
+需要在~/.bashrc或~/.bash_profile末尾加一句：
 ```
 # 如果不在 zsh 里，就启动 zsh
 if [ -z "$ZSH_VERSION" ] && [ -t 1 ]; then
